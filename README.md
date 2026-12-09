@@ -14,7 +14,7 @@ Open the editor from any document's edit view. The preview iframe loads your liv
 
 ## Floating in-iframe toolbar
 
-Hover any block in the preview to surface its floating action toolbar - move up, move down, duplicate, add-below, delete. All actions go through Payload's form state and are tracked by the plugin's undo/redo history.
+Hovering a block outlines it; clicking selects it and puts a floating action toolbar on it - move up, move down, duplicate, add-below, delete. All actions go through Payload's form state and are tracked by the plugin's undo/redo history.
 
 ![Inline block toolbar](./assets/toolbar.gif)
 
@@ -42,6 +42,10 @@ pnpm add payload-better-editor
 ```
 
 See [DEVELOPERS.md](./DEVELOPERS.md) for setup, plugin options, runtime settings, and architecture notes.
+
+## Try it locally
+
+The [`demo`](./demo) folder holds a minimal Payload app with a few sample pages and blocks. It runs on SQLite and signs you in automatically. See the [demo README](./demo/README.md) for how to start it.
 
 ## Requirements
 

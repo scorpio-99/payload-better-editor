@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com),
 and this project adheres to [Semantic Versioning](https://semver.org).
 
+## [Unreleased]
+### Added
+- A minimal demo app in `demo/` to try the editor locally: SQLite, seeded sample pages and automatic sign-in. Not part of the npm package. See `demo/README.md`.
+### Fixed
+- README: the floating toolbar appears on the selected block, not on hover.
+
 ## [1.5.0]
 ### Added
 - `defaultOpen` per collection/global (`collections: { pages: { defaultOpen: true } }`) opens the editor automatically for users who haven't toggled it yet. A user's saved open/closed choice still wins. Off by default, so existing setups are unchanged.

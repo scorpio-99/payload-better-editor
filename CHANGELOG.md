@@ -5,9 +5,9 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com),
 and this project adheres to [Semantic Versioning](https://semver.org).
 
-## [Unreleased]
+## [1.5.1]
 ### Added
-- A minimal demo app in `demo/` to try the editor locally: SQLite, seeded sample pages and automatic sign-in. Not part of the npm package. See `demo/README.md`.
+- A minimal demo app in `demo/` to try the editor locally: SQLite, seeded sample pages and automatic sign-in. Not part of the npm package. See `demo/README.md`. ([#35](https://github.com/scorpio-99/payload-better-editor/issues/35))
 ### Fixed
 - README: the floating toolbar appears on the selected block, not on hover.
 - DEVELOPERS.md: the setup step for block wrappers now shows `getBlockProps`, the troubleshooting entry points to the right step, and the note on the settings global's labels no longer says they come from `en`/`de` only.

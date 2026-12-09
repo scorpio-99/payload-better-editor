@@ -1,0 +1,41 @@
+{
+  "name": "payload-better-editor-demo",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Minimal local demo for payload-better-editor.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "setup": "pnpm --dir .. install && pnpm --dir .. build && pnpm install",
+    "dev": "next dev",
+    "generate:importmap": "payload generate:importmap",
+    "reset": "node -e \"require('fs').rmSync('demo.db',{force:true})\""
+  },
+  "dependencies": {
+    "@payloadcms/db-sqlite": "3.91.0",
+    "@payloadcms/live-preview-react": "3.91.0",
+    "@payloadcms/next": "3.91.0",
+    "@payloadcms/ui": "3.91.0",
+    "graphql": "16.14.2",
+    "next": "16.4.6",
+    "payload": "3.91.0",
+    "payload-better-editor": "file:..",
+    "react": "19.2.9",
+    "react-dom": "19.2.9"
+  },
+  "devDependencies": {
+    "@types/node": "22.5.4",
+    "@types/react": "19.2.18",
+    "@types/react-dom": "19.2.7",
+    "typescript": "5.7.3"
+  },
+  "engines": {
+    "node": ">=20.18.1",
+    "pnpm": "^9 || ^10"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
+  }
+}

@@ -54,17 +54,21 @@ pnpm payload generate:importmap
 (Use `npx payload generate:importmap` if you're not on pnpm.) Skipping this step results in `getFromImportMap: PayloadComponent not found in importMap` errors and a missing toggle button.
 
 ### 3. Add `data-better-editor-id` to your block wrappers
-Each rendered block needs a unique `data-better-editor-id` so the editor can resolve clicks back to a form-state path. Use the block row's `id`:
+Each rendered block needs a unique `data-better-editor-id` so the editor can resolve clicks back to a form-state path. Spread `getBlockProps(block)` on the wrapper; it sets the attribute from the block row's `id`:
 
 ```tsx
+import { getBlockProps } from 'payload-better-editor/client'
+
 export function RenderBlocks({ blocks }) {
   return blocks.map((block) => (
-    <div key={block.id} data-better-editor-id={block.id}>
+    <div key={block.id} {...getBlockProps(block)}>
       {/* block content */}
     </div>
   ))
 }
 ```
+
+Setting the attribute by hand works just as well: `<div data-better-editor-id={block.id}>`.
 
 Works at arbitrary nesting depth — a click on a block inside a Columns block walks up to the innermost `[data-better-editor-id]` and selects that block.
 
@@ -180,7 +184,7 @@ export default buildConfig({
 
 > **Exception — the `BetterEditorSettings` global's own labels.** The field/tab
 > labels and descriptions of the settings global are baked from the plugin's
-> bundled `en`/`de` at config-build time, because Payload serializes entity and
+> bundled translations (all built-in languages) at config-build time, because Payload serializes entity and
 > field labels into the admin layout (a React Server Component) where a runtime
 > translation function can't be passed. As a result, overriding these specific
 > strings via `config.i18n.translations` has no effect, and a newly added locale
@@ -283,7 +287,7 @@ The plugin renders the consumer's `admin.preview` URL in an unsandboxed `<iframe
 
 ### Clicking blocks in the preview does nothing
 
-The iframe loaded but no `[data-better-editor-id]` elements were found. Spread `getBlockProps(block)` on each block wrapper in your frontend (see step 2 above), and on each Lexical block converter if you embed blocks in rich text. In dev mode the browser console prints a `[better-editor]` warning when this happens.
+The iframe loaded but no `[data-better-editor-id]` elements were found. Spread `getBlockProps(block)` on each block wrapper in your frontend (see step 3 of Setup above), and on each Lexical block converter if you embed blocks in rich text. In dev mode the browser console prints a `[better-editor]` warning when this happens.
 
 ### The "Open Better Editor" toggle button is missing
 

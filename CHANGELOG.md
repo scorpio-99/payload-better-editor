@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org).
 - A minimal demo app in `demo/` to try the editor locally: SQLite, seeded sample pages and automatic sign-in. Not part of the npm package. See `demo/README.md`.
 ### Fixed
 - README: the floating toolbar appears on the selected block, not on hover.
+- DEVELOPERS.md: the setup step for block wrappers now shows `getBlockProps`, the troubleshooting entry points to the right step, and the note on the settings global's labels no longer says they come from `en`/`de` only.
 
 ## [1.5.0]
 ### Added

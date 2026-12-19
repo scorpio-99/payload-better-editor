@@ -24,6 +24,13 @@ describe('resolveFieldBlocks', () => {
     expect(resolveFieldBlocks({ blockReferences: ['hero', 'missing'] }, { hero })).toEqual([hero])
   })
 
+  it('resolves slugs listed directly in blocks', () => {
+    expect(resolveFieldBlocks({ blocks: ['hero', content, 'missing'] }, { hero })).toEqual([
+      hero,
+      content,
+    ])
+  })
+
   it('returns [] when blocks is undefined and there are no references', () => {
     expect(resolveFieldBlocks({}, undefined)).toEqual([])
   })

@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org).
 ## [Unreleased]
 ### Fixed
 - The editor, its toggle button and the settings banner lost their colors on Payload 4, which renamed the admin theme variables. ([#38](https://github.com/scorpio-99/payload-better-editor/issues/38))
+- Blocks referenced by slug in a field's `blocks`, as Payload 4 allows, are now found by the editor. ([#38](https://github.com/scorpio-99/payload-better-editor/issues/38))
 
 ## [1.5.1]
 ### Added

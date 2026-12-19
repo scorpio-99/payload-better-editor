@@ -14,25 +14,29 @@ export type BlockSchemaContext = {
   docFields: ClientField[]
   docSlug: string
   formFields: FormState
-  /** Client config block registry, used to resolve `blockReferences` slugs. */
+  /** Client config block registry, used to resolve block slugs. */
   blocksMap?: Record<string, ClientBlock>
 }
 
 type BlocksLikeField = {
-  blocks?: ClientBlock[]
+  blocks?: (ClientBlock | string)[]
   blockReferences?: (ClientBlock | string)[]
 }
 
-// Resolves a blocks field's block configs, handling `blockReferences` (slugs
-// looked up in the config block registry) where the field's own `blocks` is empty.
+const isInlineBlock = (entry: ClientBlock | string): entry is ClientBlock =>
+  typeof entry !== 'string'
+
+// Resolves a blocks field's block configs. Slugs are looked up in the config
+// block registry; Payload 3 lists them in `blockReferences`, Payload 4 in `blocks`.
 export const resolveFieldBlocks = (
   field: BlocksLikeField,
   blocksMap: Record<string, ClientBlock> | undefined,
 ): ClientBlock[] => {
-  if (!field.blockReferences) return field.blocks ?? []
+  const entries = field.blockReferences ?? field.blocks ?? []
+  if (entries.every(isInlineBlock)) return entries
   const out: ClientBlock[] = []
-  for (const ref of field.blockReferences) {
-    const block = typeof ref === 'string' ? blocksMap?.[ref] : ref
+  for (const entry of entries) {
+    const block = isInlineBlock(entry) ? entry : blocksMap?.[entry]
     if (block) out.push(block)
   }
   return out

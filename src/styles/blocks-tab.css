@@ -14,7 +14,7 @@
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  color: var(--theme-elevation-500);
+  color: var(--better-editor-text-muted);
 }
 
 .better-editor-tab__heading {
@@ -27,7 +27,7 @@
 .better-editor-tab__clear {
   flex-shrink: 0;
   padding: 6px 10px;
-  border: 1px solid var(--theme-elevation-150);
+  border: 1px solid var(--better-editor-border);
   border-radius: 4px;
   background: transparent;
   color: inherit;
@@ -37,7 +37,7 @@
 }
 
 .better-editor-tab__clear:hover {
-  background: var(--theme-elevation-100);
+  background: var(--better-editor-bg-hover);
 }
 
 /* Visual break between the block-tab header (kicker / heading / actions /
@@ -48,7 +48,7 @@
 .better-editor-tab__divider {
   margin: 20px 0;
   border: 0;
-  border-top: 1px solid var(--theme-elevation-150);
+  border-top: 1px solid var(--better-editor-border);
 }
 
 /* Block Name input */
@@ -65,20 +65,20 @@
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  color: var(--theme-elevation-500);
+  color: var(--better-editor-text-muted);
 }
 
 .better-editor-tab__block-name-input {
   padding: 8px 10px;
-  border: 1px solid var(--theme-elevation-150);
+  border: 1px solid var(--better-editor-border);
   border-radius: 4px;
-  background: var(--theme-input-bg, transparent);
+  background: var(--better-editor-bg-input);
   color: inherit;
   font: inherit;
 }
 
 .better-editor-tab__block-name-input:focus {
-  outline: 2px solid var(--theme-text);
+  outline: 2px solid var(--better-editor-text);
   outline-offset: 1px;
 }
 
@@ -97,7 +97,7 @@
   width: 32px;
   height: 32px;
   padding: 0;
-  border: 1px solid var(--theme-elevation-150);
+  border: 1px solid var(--better-editor-border);
   border-radius: 4px;
   background: transparent;
   color: inherit;
@@ -105,7 +105,7 @@
 }
 
 .better-editor-tab__action:hover:not(:disabled) {
-  background: var(--theme-elevation-100);
+  background: var(--better-editor-bg-hover);
 }
 
 .better-editor-tab__action:disabled {
@@ -114,9 +114,9 @@
 }
 
 .better-editor-tab__action--danger:hover:not(:disabled) {
-  background: var(--theme-error-100, #fee2e2);
-  color: var(--theme-error-700, #b91c1c);
-  border-color: var(--theme-error-500, #ef4444);
+  background: var(--better-editor-bg-danger);
+  color: var(--better-editor-text-danger);
+  border-color: var(--better-editor-border-danger);
 }
 
 /* Empty-state with "Add Block" CTA */
@@ -130,7 +130,7 @@
 
 .better-editor-tab__empty-text {
   margin: 0;
-  color: var(--theme-elevation-500);
+  color: var(--better-editor-text-muted);
   font-size: 13px;
   line-height: 1.4;
 }
@@ -141,7 +141,7 @@
   justify-content: center;
   gap: 8px;
   padding: 10px 14px;
-  border: 1px dashed var(--theme-elevation-200);
+  border: 1px dashed var(--better-editor-border-strong);
   border-radius: 4px;
   background: transparent;
   color: inherit;
@@ -151,7 +151,7 @@
 }
 
 .better-editor-tab__add-block:hover {
-  background: var(--theme-elevation-100);
-  border-color: var(--theme-elevation-400);
+  background: var(--better-editor-bg-hover);
+  border-color: var(--better-editor-border-hover);
   border-style: solid;
 }

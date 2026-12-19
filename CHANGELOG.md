@@ -5,6 +5,10 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com),
 and this project adheres to [Semantic Versioning](https://semver.org).
 
+## [Unreleased]
+### Fixed
+- The editor, its toggle button and the settings banner lost their colors on Payload 4, which renamed the admin theme variables. ([#38](https://github.com/scorpio-99/payload-better-editor/issues/38))
+
 ## [1.5.1]
 ### Added
 - A minimal demo app in `demo/` to try the editor locally: SQLite, seeded sample pages and automatic sign-in. Not part of the npm package. See `demo/README.md`. ([#35](https://github.com/scorpio-99/payload-better-editor/issues/35))

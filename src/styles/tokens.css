@@ -1,0 +1,36 @@
+/* Color tokens of the plugin. Payload 3 and Payload 4 name their admin theme
+   variables differently and share none of them, so each token takes the
+   Payload 3 variable when it exists and the Payload 4 one otherwise. Both
+   follow the admin's light and dark theme. */
+
+.better-editor,
+.better-editor-toggle,
+.better-editor-banner {
+  --better-editor-bg: var(--theme-bg, var(--color-bg, #fff));
+  --better-editor-bg-subtle: var(--theme-elevation-50, var(--color-bg-secondary));
+  --better-editor-bg-hover: var(--theme-elevation-100, var(--color-bg-hover));
+  --better-editor-bg-active: var(--theme-elevation-150, var(--color-bg-tertiary));
+  --better-editor-bg-input: var(--theme-input-bg, var(--field-color-bg, transparent));
+  --better-editor-bg-danger: var(--theme-error-100, var(--color-bg-danger-tertiary, #fee2e2));
+  --better-editor-bg-error: var(--theme-error-50, var(--color-bg-danger-tertiary, #fdeceb));
+
+  --better-editor-border-subtle: var(--theme-elevation-100, var(--color-border));
+  --better-editor-border: var(--theme-elevation-150, var(--color-border));
+  --better-editor-border-strong: var(--theme-elevation-200, var(--color-border-control));
+  --better-editor-border-pressed: var(--theme-elevation-300, var(--color-border-control-strong));
+  --better-editor-border-hover: var(--theme-elevation-400, var(--color-border-control-strong));
+  --better-editor-border-danger: var(--theme-error-500, var(--color-border-danger-strong, #ef4444));
+  --better-editor-border-error: var(--theme-error-250, var(--color-border-danger, #f1b0ad));
+
+  --better-editor-handle: var(--theme-elevation-300, var(--color-text-tertiary));
+  --better-editor-handle-hover: var(--theme-elevation-500, var(--color-text-secondary));
+  --better-editor-resize-hover: var(--theme-elevation-200, var(--color-bg-tertiary));
+
+  --better-editor-text: var(--theme-text, var(--color-text));
+  --better-editor-text-label: var(--theme-elevation-700, var(--color-text));
+  --better-editor-text-soft: var(--theme-elevation-600, var(--color-text-secondary, #555));
+  --better-editor-text-muted: var(--theme-elevation-500, var(--color-text-secondary));
+  --better-editor-text-disabled: var(--theme-elevation-300, var(--color-text-disabled));
+  --better-editor-text-danger: var(--theme-error-700, var(--color-text-danger, #b91c1c));
+  --better-editor-text-error: var(--theme-error-600, var(--color-text-danger, #b22a22));
+}

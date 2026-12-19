@@ -49,7 +49,7 @@ The [`demo`](./demo) folder holds a minimal Payload app with a few sample pages 
 
 ## Requirements
 
-- Payload `>=3.81.0`
+- Payload `>=3.81.0`, including the Payload 4 betas (tested with 4.0.0-beta.15)
 - React 19
 
 > **Found a bug?** Early-stage plugin, feedback is appreciated. [Open an issue](https://github.com/scorpio-99/payload-better-editor/issues/new) with steps to reproduce, your Payload version, and a minimal example. PRs welcome.

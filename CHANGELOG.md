@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com),
 and this project adheres to [Semantic Versioning](https://semver.org).
 
 ## [Unreleased]
+### Added
+- Support for Payload 4 (tested with 4.0.0-beta.15). The peer dependency now accepts the Payload 4 betas, and Payload 3 keeps working with the same package. ([#38](https://github.com/scorpio-99/payload-better-editor/issues/38))
 ### Fixed
 - The editor, its toggle button and the settings banner lost their colors on Payload 4, which renamed the admin theme variables. ([#38](https://github.com/scorpio-99/payload-better-editor/issues/38))
 - Blocks referenced by slug in a field's `blocks`, as Payload 4 allows, are now found by the editor. ([#38](https://github.com/scorpio-99/payload-better-editor/issues/38))

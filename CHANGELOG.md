@@ -5,7 +5,7 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com),
 and this project adheres to [Semantic Versioning](https://semver.org).
 
-## [Unreleased]
+## [1.6.0]
 ### Added
 - Support for Payload 4 (tested with 4.0.0-beta.15). The peer dependency now accepts the Payload 4 betas, and Payload 3 keeps working with the same package. ([#38](https://github.com/scorpio-99/payload-better-editor/issues/38))
 ### Fixed

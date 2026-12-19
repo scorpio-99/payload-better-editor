@@ -3,7 +3,7 @@
 
 .better-editor__sidebar {
   overflow: hidden;
-  border-left: 1px solid var(--theme-elevation-100);
+  border-left: 1px solid var(--better-editor-border-subtle);
 }
 
 .better-editor-sidebar {
@@ -45,7 +45,7 @@
 
 .better-editor-sidebar__tabs {
   display: flex;
-  border-bottom: 1px solid var(--theme-elevation-150);
+  border-bottom: 1px solid var(--better-editor-border);
 }
 
 .better-editor-sidebar__tab {
@@ -53,7 +53,7 @@
   padding: 12px 16px;
   border: 0;
   background: transparent;
-  color: var(--theme-elevation-500);
+  color: var(--better-editor-text-muted);
   font: inherit;
   font-weight: 500;
   cursor: pointer;
@@ -61,25 +61,25 @@
 }
 
 .better-editor-sidebar__tab:hover:not(:disabled) {
-  color: var(--theme-text);
+  color: var(--better-editor-text);
 }
 
 .better-editor-sidebar__tab:disabled {
-  color: var(--theme-elevation-300);
+  color: var(--better-editor-text-disabled);
   cursor: not-allowed;
 }
 
 .better-editor-sidebar__tab--active {
-  color: var(--theme-text);
-  border-bottom-color: var(--theme-text);
+  color: var(--better-editor-text);
+  border-bottom-color: var(--better-editor-text);
 }
 
 /* Validation summary — surfaces invalid fields across all blocks. */
 .better-editor-sidebar__errors {
   margin: 12px 16px 0;
   padding: 10px 12px;
-  border: 1px solid var(--theme-error-250, #f1b0ad);
-  background: var(--theme-error-50, #fdeceb);
+  border: 1px solid var(--better-editor-border-error);
+  background: var(--better-editor-bg-error);
   border-radius: 4px;
   font-size: 13px;
   line-height: 1.4;
@@ -88,7 +88,7 @@
 .better-editor-sidebar__errors-title {
   margin: 0 0 6px;
   font-weight: 600;
-  color: var(--theme-error-600, #b22a22);
+  color: var(--better-editor-text-error);
 }
 
 .better-editor-sidebar__errors-list {
@@ -113,18 +113,18 @@
   background: none;
   font: inherit;
   font-weight: 600;
-  color: var(--theme-error-600, #b22a22);
+  color: var(--better-editor-text-error);
   text-decoration: underline;
   cursor: pointer;
 }
 
 .better-editor-sidebar__errors-label {
   font-weight: 600;
-  color: var(--theme-error-600, #b22a22);
+  color: var(--better-editor-text-error);
 }
 
 .better-editor-sidebar__errors-message {
-  color: var(--theme-elevation-600, #555);
+  color: var(--better-editor-text-soft);
 }
 
 /* Visually hidden but available to assistive technology — used by the

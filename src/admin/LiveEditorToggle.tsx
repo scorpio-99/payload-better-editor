@@ -8,6 +8,7 @@ import { useMainWrapperPortal } from '../hooks/useMainWrapperPortal.js'
 import { buildStorageKeys } from '../internal/storage-keys.js'
 import { LayoutIcon } from './icons.js'
 import { useBetterEditorT } from '../i18n/useBetterEditorT.js'
+import '../styles/tokens.css'
 import '../styles/toggle.css'
 
 type Pref = { open?: boolean }

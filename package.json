@@ -1,6 +1,6 @@
 {
   "name": "payload-better-editor",
-  "version": "1.5.1",
+  "version": "1.6.0",
   "description": "Block editor plugin for Payload CMS that adds a side-by-side live-preview iframe and sidebar to the edit view.",
   "license": "MIT",
   "author": "scorpio-99",
@@ -65,7 +65,7 @@
     "prepublishOnly": "pnpm clean && pnpm build"
   },
   "peerDependencies": {
-    "payload": ">=3.81.0",
+    "payload": ">=3.81.0 || >=4.0.0-beta.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },

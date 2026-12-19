@@ -4,6 +4,7 @@ import React from 'react'
 import { BugIcon, GithubIcon, StarIcon } from './icons.js'
 import { VERSION } from '../version.js'
 import { useBetterEditorT } from '../i18n/useBetterEditorT.js'
+import '../styles/tokens.css'
 import '../styles/settings-banner.css'
 
 const REPO = 'scorpio-99/payload-better-editor'

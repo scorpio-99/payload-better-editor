@@ -49,7 +49,10 @@ export const useMainWrapperPortal = (
     }
 
     if (!main.style.position) main.style.position = 'relative'
-    main.style.overflow = 'hidden'
+    // `clip` instead of `hidden`: a hidden box can still be scrolled by code,
+    // and Payload 4 calls scrollIntoView on new rows, which would move the
+    // overlay out of view.
+    main.style.overflow = 'clip'
 
     // Lock outer page scroll so wheel events from iframe/sidebar don't
     // also scroll the admin shell underneath.

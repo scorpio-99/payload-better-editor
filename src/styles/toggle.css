@@ -1,17 +1,28 @@
-/* Editor toggle button — visible label + open-state emphasis layered on top
-   of Payload's own .preview-btn. */
+/* Editor toggle button. Styled on its own because Payload 4 has no
+   .preview-btn; sizes fall back to the Payload 3 variables. */
 
 .better-editor-toggle {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
   width: auto;
+  height: var(--button-height, calc(var(--base) * 1.6));
+  padding: 0 var(--spacer-2, calc(var(--base) * 0.4));
+  border: 1px solid var(--better-editor-border-subtle);
+  border-radius: var(--button-radius, var(--style-radius-s));
+  background: none;
+  color: var(--better-editor-text);
+  white-space: nowrap;
+  cursor: pointer;
 }
 
+.better-editor-toggle:hover,
 .better-editor-toggle[aria-pressed='true'] {
-  border-color: var(--theme-elevation-300);
-  background-color: var(--theme-elevation-100);
+  border-color: var(--better-editor-border-pressed);
+  background-color: var(--better-editor-bg-hover);
 }
 
 .better-editor-toggle__label {
-  display: inline-block;
   margin-right: 0.5em;
-  color: var(--theme-elevation-700);
+  color: var(--better-editor-text-label);
 }

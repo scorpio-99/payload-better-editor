@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com),
 and this project adheres to [Semantic Versioning](https://semver.org).
 
+## [1.6.0]
+### Added
+- Support for Payload 4 (tested with 4.0.0-beta.15). The peer dependency now accepts the Payload 4 betas, and Payload 3 keeps working with the same package. ([#38](https://github.com/scorpio-99/payload-better-editor/issues/38))
+### Fixed
+- The editor, its toggle button and the settings banner lost their colors on Payload 4, which renamed the admin theme variables. ([#38](https://github.com/scorpio-99/payload-better-editor/issues/38))
+- Blocks referenced by slug in a field's `blocks`, as Payload 4 allows, are now found by the editor. ([#38](https://github.com/scorpio-99/payload-better-editor/issues/38))
+- Adding an array row on Payload 4 no longer scrolls the editor out of view. ([#38](https://github.com/scorpio-99/payload-better-editor/issues/38))
+
 ## [1.5.1]
 ### Added
 - A minimal demo app in `demo/` to try the editor locally: SQLite, seeded sample pages and automatic sign-in. Not part of the npm package. See `demo/README.md`. ([#35](https://github.com/scorpio-99/payload-better-editor/issues/35))
